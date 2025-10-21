@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <h6>RYOUGI SHIKI</h6>
+    <style>
+        .MoDP{
+            
+            padding:20px;
+            display: flex;
+            margin: 70px auto;
+            flex-direction:flow;
+            justify-content: center;
+            }
+        .box1 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            width:128px;
+            height:188px;
+            margin: 0 20px;
+            box-shadow: 0 0 20px 2px rgba(0,0,0,1);
+            transition: 1s;
+        }
+        .box2 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            width:128px;
+            height:188px;
+            margin: 0 20px;
+            box-shadow: 0 0 20px 2px rgba(0,0,0,1);
+            transition: 1s;
+        }
+        .box3 {
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            width:128px;
+            height:188px;
+            margin: 0 20px;
+            box-shadow: 0 0 20px 2px rgba(0,0,0,1);
+            transition: 1s;
+        }
+        .box1 img{
+            border-radius: 5px;
+        }
+        .box2 img{
+            border-radius: 5px;
+        }
+        .box3 img{
+            border-radius: 5px;
+        }
+        .box1:hover {
+            animation: box1 2s infinite;
+            transform: scale(1.2);
+            
+        }
+        .box2:hover {
+            animation: box2 2s infinite;
+            transform: scale(1.2);
+        }
+        .box3:hover {
+            animation: box3 2s infinite;
+            transform: scale(1.2);
+            
+        }
+        @keyframes box1{
+        0% { color: rgb(255, 0, 170); }   /* Màu ban đầu */
+      50% { color: rgb(255, 220, 252); }    /* Màu trung gian */
+      100% { color: rgb(255, 0, 221); }
+        }
+        @keyframes box3{
+        0% { color: blue; }   /* Màu ban đầu */
+      50% { color: red; }    /* Màu trung gian */
+      100% { color: blue; }
+        }
+        @keyframes box2{
+        0% { color: rgb(216, 255, 20); }   /* Màu ban đầu */
+      50% { color: rgb(8, 214, 255); }    /* Màu trung gian */
+      100% { color: rgb(225, 255, 0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="MoDP">
+        <div class="box1"> 
+            <b>Void Shiki</b>
+            <img src="image_shiki/S091_Stage1.webp" alt="1" width="128px" height ="188px">
+        </div>
+        <div class="box2">
+            <b>Adult Shiki</b>
+            <img src ="image_shiki/shikiblyuee.jpg" alt="1" width="128px" height ="188px">
+        </div>
+        <div class="box3">
+            <b>Teen Shiki</b>
+            <img src ="image_shiki/shikisss.jpg" alt="1" width="128px" height ="188px">
+        </div>
+    </div>
+</body>
+</html>
